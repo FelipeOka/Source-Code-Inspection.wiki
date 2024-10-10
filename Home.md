@@ -69,4 +69,27 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 2. O Sistema devolve o saldo restante em notas.
 3. O Sistema zera o saldo disponível.
 
-2. Projeto Orientado a Objetos
+## 2. Projeto Orientado a Objetos
+
+### 2.1 Diagrama de Classes Principal
+
+![Aspose Words 97c57c73-78f7-452a-b23f-493e8740f0af 002](https://github.com/user-attachments/assets/570b9335-6d95-47fe-94ba-599161995c41)
+
+### 2.2 Diagrama de Classes de Interação
+
+![Aspose Words 97c57c73-78f7-452a-b23f-493e8740f0af 003](https://github.com/user-attachments/assets/951dd438-8bc2-482d-9219-0a8cc86ca1e8)
+
+### 2.3 Diagrama de Sequência – Inserir Dinheiro
+
+![Aspose Words 97c57c73-78f7-452a-b23f-493e8740f0af 004](https://github.com/user-attachments/assets/afb6ebf5-4282-41b0-9411-39ab38e3db49)
+
+### 2.4 Diagrama de Sequência – Solicitar Bilhete
+
+![Aspose Words 97c57c73-78f7-452a-b23f-493e8740f0af 005](https://github.com/user-attachments/assets/de6ca2bc-5360-430e-85d6-1fdd8dd6bc01)
+
+### 2.5 Diagrama de Sequência – Solicitar Troco
+
+![Aspose Words 97c57c73-78f7-452a-b23f-493e8740f0af 006](https://github.com/user-attachments/assets/cb1cc182-4a19-4c46-a41f-077bfc9e0519)
+
+
+
