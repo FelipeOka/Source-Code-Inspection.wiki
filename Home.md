@@ -113,7 +113,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.4 Diagrama de Sequência – Solicitar Bilhete
 
-![](https://github.com/FelipeOka/Source-Code-Inspection/blob/bce02c385de5dfb54b31e2ff38a697c9e2f7aa83/img/Aspose.Words.97c57c73-78f7-452a-b23f-493e8740f0af.005.png)
+![](https://github.com/FelipeOka/Source-Code-Inspection/blob/d9b8f788ab46f2d14419b0a2cc8eda2ec29425d5/img/bilhete.drawio.png)
 
 ### 2.5 Diagrama de Sequência – Solicitar Troco
 
